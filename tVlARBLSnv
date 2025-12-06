@@ -1,0 +1,17 @@
+import random
+
+word_list = ['apple', 'banana', 'orange', 'grape', 'kiwi']
+random_word = random.choice(word_list)
+
+print("Random word: ", random_word)
+
+if random_word == 'apple':
+    print("This is a fruit")
+elif random_word == 'banana':
+    print("This is a fruit")
+elif random_word == 'orange':
+    print("This is a fruit")
+elif random_word == 'grape':
+    print("This is a fruit")
+else:
+    print("This is not a fruit")
